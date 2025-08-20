@@ -1,21 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:widgets_app/config/menu/menu_items.dart';
+import 'package:widgets_app/presentation/screens/buttons/button_screen.dart';
 
-final appMenuItems = <MenuItem>[
-    MenuItem(
-      title: 'Botones',
-      subTitle: 'Varios botones en Flutter',
-      link: '/buttons',
-      icon: Icons.smart_button_outlined
-    ),
-     MenuItem(
-      title: 'Tarjetas',
-      subTitle: 'Un contenedor estilizado',
-      link: '/card',
-      icon: Icons.credit_card
-    ),
-    
-  ];
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -64,7 +50,11 @@ class _CustomListTile extends StatelessWidget {
     title: Text(menuItem.title),
     subtitle: Text(menuItem.subTitle),
     onTap: () {
-      //navegar a otra pantalla
+      Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (context) => const ButtonScreen(),
+      ),
+  );
     });
   }
 }
