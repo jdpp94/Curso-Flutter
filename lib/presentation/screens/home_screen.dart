@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:widgets_app/config/menu/menu_items.dart';
 import 'package:widgets_app/presentation/screens/buttons/button_screen.dart';
 
@@ -50,11 +51,13 @@ class _CustomListTile extends StatelessWidget {
     title: Text(menuItem.title),
     subtitle: Text(menuItem.subTitle),
     onTap: () {
-      Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (context) => const ButtonScreen(),
-      ),
-  );
+  //     Navigator.of(context).push(
+  //     MaterialPageRoute<void>(
+  //       builder: (context) => const ButtonScreen(),
+  //     ),
+  // );
+
+  context.push(menuItem.link);
     });
   }
 }
