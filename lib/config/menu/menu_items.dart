@@ -59,7 +59,7 @@ const appMenuItems = <MenuItem>[
   MenuItem(
     title: 'Tutorial', 
     subTitle: 'Tutorial de aplicacion', 
-    link: '/tutorail', 
+    link: '/tutorial', 
     icon: Icons.accessible_rounded
   ),
 
