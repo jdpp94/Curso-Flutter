@@ -62,6 +62,12 @@ const appMenuItems = <MenuItem>[
     link: '/tutorial', 
     icon: Icons.accessible_rounded
   ),
+   MenuItem(
+    title: 'Infinite scroll', 
+    subTitle: 'Un scroll infinito', 
+    link: '/infinite-scroll', 
+    icon: Icons.safety_check_outlined
+  ),
 
 
 ];
