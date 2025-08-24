@@ -17,7 +17,12 @@ class MenuItem {
 
 
 const appMenuItems = <MenuItem>[
-
+  MenuItem(
+    title: 'Counter screen', 
+    subTitle: 'Un contador', 
+    link: '/counter-screen', 
+    icon: Icons.safety_check_outlined
+  ),
   MenuItem(
     title: 'Botones', 
     subTitle: 'Varios botones en Flutter', 
@@ -68,6 +73,7 @@ const appMenuItems = <MenuItem>[
     link: '/infinite-scroll', 
     icon: Icons.safety_check_outlined
   ),
+  
 
 
 ];

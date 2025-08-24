@@ -50,5 +50,10 @@ final appRouter = GoRouter(
       path: '/infinite-scroll',
       builder: (context,state) => InfiniteScrollScreen(),
       ),
+        GoRoute(
+      name: CounterScreen.name,
+      path: '/counter-screen',
+      builder: (context,state) => CounterScreen(),
+      ),
     
   ]);
