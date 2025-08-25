@@ -73,6 +73,12 @@ const appMenuItems = <MenuItem>[
     link: '/infinite-scroll', 
     icon: Icons.safety_check_outlined
   ),
+  MenuItem(
+    title: 'Theme changer screen', 
+    subTitle: 'Cambio de tema', 
+    link: '/theme-changer', 
+    icon: Icons.safety_check_outlined
+  ),
   
 
 
